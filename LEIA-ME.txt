@@ -1,0 +1,15 @@
+ZARA ENGENHARIA — SITE
+
+Conteúdo:
+- index.html: página principal responsiva
+- assets/logo-zara.webp: logo enviada pelo cliente
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta e dê dois cliques em index.html.
+
+Publicação:
+Envie o conteúdo da pasta para a pasta public_html da hospedagem (por exemplo, Hostinger).
+Mantenha a pasta assets junto do index.html para a logo aparecer corretamente.
+
+Os botões de contato direcionam para o WhatsApp informado e o Instagram oficial informado.
